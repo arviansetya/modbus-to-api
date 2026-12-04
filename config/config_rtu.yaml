@@ -1,0 +1,189 @@
+connection:
+  mode: "rtu"
+  rtu:
+    port: "COM1"              # Ganti ke port sesuai (contoh: "COM3" di Windows atau "/dev/ttyUSB0" di Linux)
+    baudrate: 9600
+    data_bits: 8
+    parity: "N"               # N = None, E = Even, O = Odd
+    stop_bits: 1
+
+tasks:
+  # - name: "auto scan coil status(1)"
+  #   slave_id: 1
+  #   function: 1
+  #   address: 0
+  #   quantity: 10
+  #   scan_rate: 1000 # Changed scan_rate to 1000 ms
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "coil"
+
+  #- name: "auto scan input status(2)"
+  #  slave_id: 1
+  #  function: 2
+  #  address: 0
+  #  quantity: 10
+  #  scan_rate: 1000
+  #  base_address: 0
+  #  mode: "scan"
+  #  type: "coil"
+
+  # - name: "auto scan read holding registers(3) signed"
+  #   slave_id: 1
+  #   function: 3
+  #   address: 0
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "signed"
+
+  # - name: "auto scan read holding registers(3) unsigned"
+  #   slave_id: 1
+  #   function: 3
+  #   address: 10
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "binary"
+
+  # - name: "auto scan read holding registers(3) hex"
+  #   slave_id: 1
+  #   function: 3
+  #   address: 20
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "hex"
+
+  # - name: "auto scan read holding registers(3) binary"
+  #   slave_id: 1
+  #   function: 3
+  #   address: 30
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "binary"
+
+  # - name: "auto scan read holding registers(3) float_abcd"
+  #   slave_id: 1
+  #   function: 3
+  #   address: 40
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "float_abcd"
+
+  # - name: "auto scan read holding registers(3) float_cdab"
+  #   slave_id: 1
+  #   function: 3
+  #   address: 50
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "float_cdab"
+
+  # - name: "auto scan read holding registers(3) float_badc"
+  #   slave_id: 1
+  #   function: 3
+  #   address: 60
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "float_badc"
+
+  # - name: "auto scan read holding registers(3) float_dcba"
+  #   slave_id: 1
+  #   function: 3
+  #   address: 70
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "float_dcba"
+
+  # - name: "auto scan read holding registers(3) signed"
+  #   slave_id: 1
+  #   function: 4
+  #   address: 0
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "signed"
+
+  # - name: "auto scan read holding registers(3) unsigned"
+  #   slave_id: 1
+  #   function: 4
+  #   address: 10
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "binary"
+
+  # - name: "auto scan read holding registers(3) hex"
+  #   slave_id: 1
+  #   function: 4
+  #   address: 20
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "hex"
+
+  # - name: "auto scan read holding registers(3) binary"
+  #   slave_id: 1
+  #   function: 4
+  #   address: 30
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "binary"
+
+  # - name: "auto scan read holding registers(3) float_abcd"
+  #   slave_id: 1
+  #   function: 4
+  #   address: 40
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "float_abcd"
+
+  # - name: "auto scan read holding registers(3) float_cdab"
+  #   slave_id: 1
+  #   function: 4
+  #   address: 50
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "float_cdab"
+
+  # - name: "auto scan read holding registers(3) float_badc"
+  #   slave_id: 1
+  #   function: 4
+  #   address: 60
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "float_badc"
+
+  # - name: "auto scan read holding registers(3) float_dcba"
+  #   slave_id: 1
+  #   function: 4
+  #   address: 70
+  #   quantity: 10
+  #   scan_rate: 1000
+  #   base_address: 0
+  #   mode: "scan"
+  #   type: "float_dcba"

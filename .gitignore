@@ -1,0 +1,7 @@
+# Compiled binaries
+*.exe
+modbus_gateway
+
+# Distribution & runtime logs
+dist/
+logs/
