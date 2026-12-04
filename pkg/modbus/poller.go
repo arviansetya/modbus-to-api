@@ -74,7 +74,7 @@ func runScanTask(task TaskConfig, client modbusLib.Client, mu *sync.Mutex, setSl
 
 func readScan(task TaskConfig, client modbusLib.Client) ([]RegisterResult, error) {
 	address := task.Address
-	if task.BaseAddress == 1 {
+	if task.BaseAddress == 1 && address > 0 {
 		address -= 1
 	}
 
@@ -145,7 +145,7 @@ func parseScanResults(raw []byte, task TaskConfig) []RegisterResult {
 		}
 
 		results = append(results, RegisterResult{
-			Register: task.Address + uint16(i*blockSize) + uint16(task.BaseAddress),
+			Register: task.Address + uint16(i*blockSize),
 			Value:    value,
 			Type:     task.Type,
 		})
@@ -183,7 +183,7 @@ func parseBits(raw []byte, task TaskConfig) []RegisterResult {
 		bit := (raw[byteIndex] >> bitIndex) & 0x01
 
 		results = append(results, RegisterResult{
-			Register: task.Address + uint16(i) + uint16(task.BaseAddress),
+			Register: task.Address + uint16(i),
 			Value:    bit,
 			Type:     "coil",
 		})
